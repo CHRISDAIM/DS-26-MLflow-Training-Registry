@@ -1,0 +1,39 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Operational validation</title><style>body{font:16px system-ui;background:#0c1727;color:#eef4ff;max-width:60rem;margin:2rem auto;padding:1rem}a{color:#7bd6e4}section,details{background:#172942;padding:1rem;margin:1rem 0;border-radius:.7rem}pre{overflow:auto;color:#b9d9ec;white-space:pre-wrap}summary{cursor:pointer;font-weight:bold}input,select{margin:0 .5em}</style><h1>MLflow Training and Model Registry</h1><p>Room occupancy, not employee monitoring. Do not operate building systems based on this demo alone.</p><a href='https://archive.ics.uci.edu/dataset/357/occupancy+detection'>Primary data and terms</a><details open><summary>decision</summary><pre>Validation-selected model promoted only if the locked later test satisfies both release thresholds.</pre></details><details open><summary>data_sha256</summary><pre>{
+  &quot;occupancy+detection.zip&quot;: &quot;4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a&quot;
+}</pre></details><details open><summary>validation</summary><pre>{
+  &quot;fit_rows&quot;: 8794,
+  &quot;validation_rows&quot;: 2014,
+  &quot;test_rows&quot;: 9752,
+  &quot;candidate_metrics&quot;: {
+    &quot;logistic&quot;: {
+      &quot;validation&quot;: {
+        &quot;balanced_accuracy&quot;: 0.9761,
+        &quot;brier&quot;: 0.0139,
+        &quot;average_precision&quot;: 0.9972
+      },
+      &quot;test&quot;: {
+        &quot;balanced_accuracy&quot;: 0.8936,
+        &quot;brier&quot;: 0.0541,
+        &quot;average_precision&quot;: 0.9245
+      }
+    },
+    &quot;gradient_boosted&quot;: {
+      &quot;validation&quot;: {
+        &quot;balanced_accuracy&quot;: 0.9974,
+        &quot;brier&quot;: 0.0028,
+        &quot;average_precision&quot;: 0.9984
+      },
+      &quot;test&quot;: {
+        &quot;balanced_accuracy&quot;: 0.9755,
+        &quot;brier&quot;: 0.0294,
+        &quot;average_precision&quot;: 0.9826
+      }
+    }
+  },
+  &quot;gate_passed&quot;: true
+}</pre></details><details open><summary>release</summary><pre>{
+  &quot;name&quot;: &quot;room-occupancy&quot;,
+  &quot;version&quot;: 1,
+  &quot;model&quot;: &quot;gradient_boosted&quot;,
+  &quot;run_id&quot;: &quot;9d4322e8ead14cc88c3a696ef2f3f5e3&quot;
+}</pre></details></html>

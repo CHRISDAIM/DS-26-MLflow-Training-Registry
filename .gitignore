@@ -1,0 +1,9 @@
+data/
+artifacts/
+.venv/
+__pycache__/
+*.db
+*.pyc
+
+mlruns/
+mlartifacts/

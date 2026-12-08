@@ -1,0 +1,44 @@
+{
+  "decision": "Validation-selected model promoted only if the locked later test satisfies both release thresholds.",
+  "data_sha256": {
+    "occupancy+detection.zip": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a"
+  },
+  "validation": {
+    "fit_rows": 8794,
+    "validation_rows": 2014,
+    "test_rows": 9752,
+    "candidate_metrics": {
+      "logistic": {
+        "validation": {
+          "balanced_accuracy": 0.9761,
+          "brier": 0.0139,
+          "average_precision": 0.9972
+        },
+        "test": {
+          "balanced_accuracy": 0.8936,
+          "brier": 0.0541,
+          "average_precision": 0.9245
+        }
+      },
+      "gradient_boosted": {
+        "validation": {
+          "balanced_accuracy": 0.9974,
+          "brier": 0.0028,
+          "average_precision": 0.9984
+        },
+        "test": {
+          "balanced_accuracy": 0.9755,
+          "brier": 0.0294,
+          "average_precision": 0.9826
+        }
+      }
+    },
+    "gate_passed": true
+  },
+  "release": {
+    "name": "room-occupancy",
+    "version": 1,
+    "model": "gradient_boosted",
+    "run_id": "9d4322e8ead14cc88c3a696ef2f3f5e3"
+  }
+}
